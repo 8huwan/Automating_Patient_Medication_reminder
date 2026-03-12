@@ -1,0 +1,2 @@
+# This directory stores the SQLite database (hospital.db)
+# The .gitignore file prevents hospital.db from being committed to git
